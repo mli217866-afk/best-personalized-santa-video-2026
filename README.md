@@ -19,6 +19,7 @@ Prices and features change every season, so this list describes each service and
 - [Video from Santa (videofromsanta.com)](https://videofromsanta.com) - Personalized video from Santa for kids. *(Separate service with a similar name, not affiliated with the maintainer.)*
 - [Santa's Message](https://www.santavideomessage.com) - Personalized Santa video messages.
 - [Message From Santa](https://www.messagefromsanta.com) - Personalized calls and messages from Santa Claus.
+- [Magic by Name](https://magicbyname.com/en/) - AI-made video (about 1 minute) of Santa saying a child's first name, with a free preview of the name before you pay, one-time price, no photo of the child needed, delivered by email within 24 hours; also in Spanish, German and Swedish. *(Run by the author of this pull request.)*
 
 ## Real Santa performers
 
